@@ -1,0 +1,10 @@
+# 所有文字檔自動處理換行
+* text=auto
+
+# Python 檔案使用 LF 換行
+*.py text eol=lf
+
+# 不合併二進位檔
+*.png binary
+*.jpg binary
+*.ico binary
